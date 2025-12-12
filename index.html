@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="style.css" />
+    <title>To-Do List — Priority</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">To-Do List</div>
+
+        <div class="addTask">
+    <input type="text" placeholder="Add a task" id="inputTask">
+
+    <select id="prioritySelect">
+        <option value="High">High</option>
+        <option value="Medium" selected>Medium</option>
+        <option value="Low">Low</option>
+    </select>
+
+    <button id="addBtn">Add Task</button>
+</div>
+
+
+        <ul class="task-list" id="taskList"></ul>
+    </div>
+
+    <div id="priorityPopup" class="priority-popup hidden" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+        <div class="popup-card" role="document">
+            <div id="popupTitle" class="popup-title">Choose priority</div>
+            <div class="priority-buttons" role="group" aria-label="Priority options">
+                <button data-priority="High" class="priority-high" type="button" tabindex="0">High</button>
+                <button data-priority="Medium" class="priority-medium" type="button" tabindex="0">Medium</button>
+                <button data-priority="Low" class="priority-low" type="button" tabindex="0">Low</button>
+            </div>
+            <button id="cancelPriority" class="cancel-btn" type="button">Cancel</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

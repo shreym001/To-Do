@@ -1,0 +1,184 @@
+
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; 
+    min-height: 100vh;
+    background-color: rgb(230,230,230);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.container{
+    border: none;
+    border-radius: 12px;
+    background-color: rgb(156, 222, 252);
+    width: 360px;
+    padding: 18px;
+    margin-top: 40px;
+    box-shadow: 4px 5px 12px rgba(0,0,0,0.15);
+}
+
+.header{
+    text-align: center;
+    padding: 8px 0;
+    font-size: 1.4em;
+    font-weight: 900;
+    border-bottom: 1px solid rgba(0,0,0,0.2);
+    margin-bottom: 14px;
+}
+
+.addTask{
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.addTask input{
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid rgba(0,0,0,0.12);
+    outline: none;
+    font-size: 0.95rem;
+}
+
+.addTask input:focus{
+    box-shadow: 0 0 0 3px rgba(255,255,255,0.6);
+}
+
+.addTask button{
+    background-color: #ffd54a;
+    color: rgb(20,20,20);
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid rgba(0,0,0,0.08);
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.addTask button:hover{
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.12);
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 10px;
+    gap: 8px;
+    box-shadow: 0 1px 0 rgba(0,0,0,0.03);
+}
+
+.task-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.task-text {
+    font-size: 0.98rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.badge {
+    padding: 4px 8px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: white;
+    text-transform: uppercase;
+}
+
+.badge-high { background: #e53935; }   
+.badge-medium { background: #fb8c00; } 
+.badge-low { background: #43a047; }     
+
+.time {
+    font-size: 0.78rem;
+    color: rgba(0,0,0,0.6);
+}
+
+.delete-btn {
+    background: transparent;
+    border: 1px solid rgba(0,0,0,0.08);
+    padding: 6px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.priority-popup.hidden { display: none; }
+.priority-popup {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,0.35);
+    z-index: 40;
+}
+
+.popup-card{
+    background: white;
+    padding: 16px;
+    border-radius: 10px;
+    width: 320px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    text-align: center;
+}
+
+.popup-title{
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.priority-buttons{
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.priority-buttons button{
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 800;
+    color: white;
+}
+
+.priority-high{ background: #e53935; }
+.priority-medium{ background: #fb8c00; }
+.priority-low{ background: #43a047; }
+
+.cancel-btn{
+    background: transparent;
+    border: none;
+    color: rgba(0,0,0,0.7);
+    cursor: pointer;
+    font-weight: 700;
+    margin-top: 6px;
+}
+
+select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid rgba(0,0,0,0.12);
+    font-size: 0.9rem;
+}
+
